@@ -1,0 +1,24 @@
+# ModelSim / Questa
+work/
+*.wlf
+wlft*
+vsim.wlf
+transcript
+*.mti
+*.mpf
+*.vcd
+*.qdb
+*.qpg
+*.qtl
+
+# Verilator
+obj_dir/
+vobj/
+
+# Cadence
+*.log
+*.jou
+xcelium.d/
+INCA_libs/
+genus.cmd*
+innovus.cmd*
