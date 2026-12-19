@@ -1,6 +1,6 @@
 # Multi-Kernel CNN Hardware Accelerator
 
-A SystemVerilog convolution accelerator that applies **3 kernels in parallel** to an input feature map using an **output-stationary 2D systolic array** fed by a chained im2col address generator.
+A convolution accelerator that applies **3 kernels in parallel** to an input feature map using an **output-stationary 2D systolic array** fed by a chained im2col address generator.
 
 | Parameter | Value |
 |---|---|
